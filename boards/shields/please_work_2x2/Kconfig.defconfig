@@ -1,0 +1,7 @@
+if SHIELD_PLEASE_WORK_2X2
+
+# Name must be less than 16 characters long!
+config ZMK_KEYBOARD_NAME
+    default "Please Work 2x2"
+
+endif
